@@ -2,7 +2,7 @@
 
 # 许可证
 
-本项目 [Wiki](https://github.com/EatKun/zh_hans.wiki) **使用 [Creative Commons Attribution 4.0 International Public License](https://raw.githubusercontent.com/OneSitos/EatKun/refs/heads/main/LICENSE-text)** 进行授权，在使用这些文本时，请标注来源。
+本项目 [Wiki](https://github.com/EatKun/zh_hans/wiki) **使用 [Creative Commons Attribution 4.0 International Public License](https://raw.githubusercontent.com/OneSitos/EatKun/refs/heads/main/LICENSE-text)** 进行授权，在使用这些文本时，请标注来源。
 
 # 免责声明
 
